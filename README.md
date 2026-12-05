@@ -38,15 +38,6 @@ Gosto muito de tecnologia, programação e de explorar novos conhecimentos. Aqui
 
 <img 
     align="left" 
-    alt="React" 
-    title="React"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-
-<img 
-    align="left" 
     alt="JavaScript" 
     title="JavaScript"
     width="30px" 
@@ -56,11 +47,11 @@ Gosto muito de tecnologia, programação e de explorar novos conhecimentos. Aqui
 
 <img 
     align="left" 
-    alt="Typescript" 
-    title="Typescript"
+    alt="Node.js" 
+    title="Node.js"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
 />
 
 <img 
