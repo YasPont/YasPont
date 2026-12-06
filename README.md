@@ -2,9 +2,11 @@
 
 **`Desenvolvedora FullStack`**
 
-Meu nome é Yasmin, tenho 20 anos e sou natural de Marco-CE. Concluí o Ensino Médio na EEEP Monsenhor Waldir Lopes de Castro, onde também obtive formação técnica em Desenvolvimento de Sistemas. Atualmente, curso Engenharia de Produção na Universidade Federal do Ceará (UFC).
+🎓 Técnica em Desenvolvimento de Sistemas | Graduanda em Engenharia de Produção na Universidade Federal do Ceará (UFC).
 
-Gosto muito de tecnologia, programação e de explorar novos conhecimentos. Aqui você encontrará alguns dos meus projetos e trabalhos desenvolvidos ao longo da minha jornada de aprendizado.
+💻 Gosto muito de tecnologia, programação e de explorar novos conhecimentos. 
+
+Este espaço reúne meus projetos de desenvolvimento, experimentos com novas ferramentas e soluções criadas ao longo da minha formação.  
 
 <p>
   <a href="mailto:antoniayasminpontes@gmail.com">
@@ -17,10 +19,43 @@ Gosto muito de tecnologia, programação e de explorar novos conhecimentos. Aqui
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Tecnologias e Ferramentas 
 
+**Back-end & Banco de Dados**
+<p>
 <img 
-    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img  
+    alt="FastAPI" 
+    title="FastAPI"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" 
+/>
+<img 
+    alt="MySQL" 
+    title="MySQL"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
+/>
+<img 
+    alt="Node.js" 
+    title="Node.js"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
+/>
+</p>
+
+**Front-end & Mobile**
+<p>
+<img 
     alt="HTML"
     title="HTML" 
     width="30px" 
@@ -28,70 +63,46 @@ Gosto muito de tecnologia, programação e de explorar novos conhecimentos. Aqui
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
 />
 <img 
-    align="left" 
     alt="CSS" 
     title="CSS"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
-
 <img 
-    align="left" 
     alt="JavaScript" 
     title="JavaScript"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
 />
-
 <img 
-    align="left" 
-    alt="Node.js" 
-    title="Node.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Cplusplus" 
-    title="Cplusplus"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
-/>
-
-<img 
-    align="left" 
     alt="Flutter" 
     title="Flutter"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
 />
+</p>
 
-<br/>
-<br/>
+**Outras Linguagens & Versionamento**
+<p>
+<img 
+    alt="C++" 
+    title="C++"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
+/>
+<img 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+</p>
+
 
 ### 📊 Estatísticas
 <p>
