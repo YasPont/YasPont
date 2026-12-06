@@ -4,9 +4,7 @@
 
 🎓 Técnica em Desenvolvimento de Sistemas | Graduanda em Engenharia de Produção na Universidade Federal do Ceará (UFC).
 
-💻 Gosto muito de tecnologia, programação e de explorar novos conhecimentos. 
-
-Este espaço reúne meus projetos de desenvolvimento, experimentos com novas ferramentas e soluções criadas ao longo da minha formação.  
+💻 Este espaço reúne meus projetos de desenvolvimento, experimentos com novas ferramentas e soluções criadas ao longo da minha formação.  
 
 <p>
   <a href="mailto:antoniayasminpontes@gmail.com">
