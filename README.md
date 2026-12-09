@@ -18,8 +18,6 @@
 ---
 
 ### 🤖 Tecnologias e Ferramentas 
-
-**Back-end & Banco de Dados**
 <p>
 <img 
     alt="Python" 
@@ -49,10 +47,6 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
 />
-</p>
-
-**Front-end & Mobile**
-<p>
 <img 
     alt="HTML"
     title="HTML" 
@@ -81,10 +75,6 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
 />
-</p>
-
-**Outras Linguagens & Versionamento**
-<p>
 <img 
     alt="C++" 
     title="C++"
@@ -122,7 +112,7 @@
 
 <br clear="left" />
 
-### Commits  
+ 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YasPont/YasPont/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YasPont/YasPont/output/github-snake.svg" />
