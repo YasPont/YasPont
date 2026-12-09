@@ -2,9 +2,9 @@
 
 **`Desenvolvedora FullStack`**
 
-🎓 Técnica em Desenvolvimento de Sistemas | Graduanda em Engenharia de Produção na Universidade Federal do Ceará (UFC).
+🎓 Técnica em Desenvolvimento de Sistemas
 
-💻 Este espaço reúne meus projetos de desenvolvimento, experimentos com novas ferramentas e soluções criadas ao longo da minha formação.  
+💻 Graduanda em Engenharia de Produção na Universidade Federal do Ceará (UFC)
 
 <p>
   <a href="mailto:antoniayasminpontes@gmail.com">
