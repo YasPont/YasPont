@@ -17,7 +17,7 @@
 
 ---
 
-### 🤖 Tecnologias e Ferramentas 
+### 🤖 Linguagens e Frameworks
 <p>
 <img 
     alt="Python" 
@@ -61,13 +61,6 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
 />
-  <img 
-    alt="Figma" 
-    title="Figma"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
-/>
 <img 
     alt="JavaScript" 
     title="JavaScript"
@@ -89,6 +82,10 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
 />
+</p>
+
+### 🛠️ Ferramentas
+<p>
 <img 
     alt="Git" 
     title="Git"
@@ -103,8 +100,29 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
 /> 
+<img 
+    alt="Figma" 
+    title="Figma"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
+/>
+<img 
+    alt="Trello" 
+    title="Trello"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" 
+/>
+<img 
+    alt="Notion" 
+    title="Notion"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" 
+/>
 </p>
-
+<br>
 
 ### 📊 Estatísticas
 <p>
@@ -126,6 +144,7 @@
 
 <br clear="left" />
 
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YasPont/YasPont/output/github-snake-dark.svg" />
