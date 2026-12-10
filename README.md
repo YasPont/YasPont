@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=25&pause=1000&color=FF6B81&width=300&height=40&lines=Oii!+Eu+sou+a+Yasmin)](https://git.io/typing-svg)
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedora Full Stack`**
 
 🎓 Técnica em Desenvolvimento de Sistemas
 
