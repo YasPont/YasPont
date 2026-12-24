@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/antonia-yasmin-pontes">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-C9184A?style=for-the-badge"/>
   </a>
-  <a href="https://t.me/yasminpontexs">
+  <a href="https://t.me/userpontexs">
     <img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
 </p>
